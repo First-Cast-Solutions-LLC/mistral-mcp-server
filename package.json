@@ -1,0 +1,56 @@
+{
+  "name": "mistral-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP Server for Mistral AI API - providing full access to chat, embeddings, fine-tuning, agents, OCR, audio transcription and more",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "mistral-mcp-server": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/firstcastsolutions/mistral-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/firstcastsolutions/mistral-mcp-server/issues"
+  },
+  "homepage": "https://github.com/firstcastsolutions/mistral-mcp-server#readme",
+  "keywords": [
+    "mcp",
+    "mistral",
+    "ai",
+    "llm",
+    "claude",
+    "api",
+    "model-context-protocol",
+    "fine-tuning",
+    "embeddings",
+    "ocr",
+    "agents",
+    "chat-completion"
+  ],
+  "author": "First Cast Solutions LLC",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "axios": "^1.7.0",
+    "express": "^4.21.0",
+    "form-data": "^4.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.25",
+    "@types/node": "^22.19.3",
+    "typescript": "^5.6.0"
+  }
+}
